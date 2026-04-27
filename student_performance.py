@@ -1,9 +1,4 @@
-# ============================================================
-#   Student Performance Predictor
-#   Author  : Your Name
-#   Model   : Linear Regression
-#   Libraries: pandas, matplotlib, scikit-learn, numpy
-# ============================================================
+
 
 import numpy as np
 import pandas as pd
